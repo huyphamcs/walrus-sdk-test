@@ -1,0 +1,10 @@
+
+
+#Ignore vscode AI rules
+.github/instructions/codacy.instructions.md
+node_modules/
+.env
+walrus-downloads/
+downloaded-package.json
+walrus-upload-info.json
+CLAUDE.md
